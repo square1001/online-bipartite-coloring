@@ -1,0 +1,12 @@
+potential_increase=3738
+m=5 delta1=242
+00012
+00012
+01233
+10233
+potential_increase=3738
+m=4 delta1=208
+0012
+0012
+0122
+1022
